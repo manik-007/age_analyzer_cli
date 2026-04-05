@@ -1,0 +1,13 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Data file (user-generated, should not be tracked)
+data.json
+
+# Environment variables (future use)
+.env
+
+# OS-specific files
+.DS_Store
+Thumbs.db
